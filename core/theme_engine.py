@@ -150,20 +150,35 @@ def build_theme_tokens(style: str, custom_accent: str = "#8AB4F8") -> dict[str, 
     sys_accent = read_system_accent()
     mat_you = read_material_you_palette()
 
-    if style == "material_you" and mat_you:
+    if style == "material_you":
+        if mat_you:
+            return {
+                "style": "material_you",
+                "label": "Material You",
+                "source": mat_you["source"],
+                "accent": mat_you["accent"],
+                "windowBg": mat_you["windowBg"],
+                "cardTint": _blend(mat_you["surfaceTint"], mat_you["accent"], 0.08),
+                "textPrimary": mat_you["textPrimary"],
+                "textSecondary": mat_you["textSecondary"],
+                "borderTint": mat_you["accent"],
+                "sheen": True,
+                "isLightAccent": True,
+                "statusRed": mat_you["error"],
+            }
         return {
             "style": "material_you",
             "label": "Material You",
-            "source": mat_you["source"],
-            "accent": mat_you["accent"],
-            "windowBg": mat_you["windowBg"],
-            "cardTint": _blend(mat_you["surfaceTint"], mat_you["accent"], 0.08),
-            "textPrimary": mat_you["textPrimary"],
-            "textSecondary": mat_you["textSecondary"],
-            "borderTint": mat_you["accent"],
+            "source": "Fallback (ОС / DWM)",
+            "accent": sys_accent,
+            "windowBg": _blend("#14171B", sys_accent, 0.12),
+            "cardTint": _blend("#23272D", sys_accent, 0.10),
+            "textPrimary": "#F2F5F8",
+            "textSecondary": "#B3BCC6",
+            "borderTint": sys_accent,
             "sheen": True,
             "isLightAccent": True,
-            "statusRed": mat_you["error"],
+            "statusRed": "#F27979",
         }
 
     if style == "system":
