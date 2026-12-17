@@ -10,9 +10,23 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/ivansedlyar0-star/Nexor/releases/latest">
+    <img alt="Release" src="https://img.shields.io/github/v/release/ivansedlyar0-star/Nexor?style=flat-square&color=10b981&label=release" />
+  </a>
+  <a href="https://github.com/ivansedlyar0-star/Nexor/actions/workflows/release.yml">
+    <img alt="Build & Tests" src="https://github.com/ivansedlyar0-star/Nexor/actions/workflows/release.yml/badge.svg" />
+  </a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Linux%20%7C%20Windows%2010%2F11-1a1617?style=flat-square" />
   <img alt="UI" src="https://img.shields.io/badge/UI-Qt%206%20%2F%20QML%20Liquid%20Glass-4f46e5?style=flat-square" />
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-10b981?style=flat-square" />
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-64748b?style=flat-square" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ivansedlyar0-star/Nexor/releases/latest"><b>Скачать для Windows и Linux</b></a>
+  ·
+  <a href="#поддерживаемые-устройства">Поддерживаемые устройства</a>
+  ·
+  <a href="#установка">Установка</a>
 </p>
 
 ---
@@ -55,10 +69,10 @@
 
 ### Готовые сборки (рекомендуется)
 
-Скачайте последний релиз в разделе **Releases** репозитория на GitHub:
+Скачайте последний релиз в разделе [**Releases**](https://github.com/ivansedlyar0-star/Nexor/releases/latest):
 
 #### Windows 10 / 11
-1. Скачайте архив `Nexor-windows-x64.zip` и распакуйте его в удобную папку (например, `C:\Program Files\Nexor` или `%LOCALAPPDATA%\Nexor`).
+1. Скачайте архив **`Nexor-windows-x64.zip`** и распакуйте его в удобную папку (например, `C:\Program Files\Nexor` или `%LOCALAPPDATA%\Nexor`).
 2. Запустите `Nexor.exe`.
 3. В *Настройках* можно включить **«Автозапуск с системой»** (записывается в `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`).
 4. На Windows 11 автоматически включаются скругления и полупрозрачный эффект DWM Acrylic.
@@ -67,12 +81,12 @@
 > **Про статус Windows-версии:** Windows-архив собирается автоматически через GitHub Actions (`windows-latest`), где проходят компиляция, модульные тесты и QML smoke-test. Аппаратное поведение `pycaw`, `hidapi`, `RegisterHotKey` и `kdeconnect-cli` на реальной машине с Windows рекомендуется перепроверить после установки.
 
 #### Linux (Arch / CachyOS / Ubuntu / Fedora)
-1. Скачайте архив `Nexor-linux-x64.tar.gz` и распакуйте:
+1. Скачайте архив **`Nexor-linux-x64.tar.gz`** и распакуйте:
    ```bash
    tar -xzf Nexor-linux-x64.tar.gz
    cd Nexor
    ```
-2. Запустите установщик ярлыка и иконки (опционально):
+2. Добавьте ярлык и иконку в меню приложений (опционально):
    ```bash
    bash install_linux.sh
    ```
@@ -81,6 +95,11 @@
 ---
 
 ### Запуск и сборка из исходников
+
+```bash
+git clone https://github.com/ivansedlyar0-star/Nexor.git
+cd Nexor
+```
 
 #### Linux
 Системные зависимости: Python 3.10+, `PySide6`, `psutil`, для расширенных функций — `pactl`/`wpctl`, `bluez`/`bluetoothctl`, `kdeconnect-cli`, `notify-send` (опционально: `libratbag`, `solaar`, `openrgb`).
