@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E1E1E4"/>
+      <stop offset="100%" stop-color="#CBCBCE"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crisp iOS-style superellipse squircle tile -->
+  <path
+    d="M 256 20
+       C 444 20, 492 68, 492 256
+       C 492 444, 444 492, 256 492
+       C 68 492, 20 444, 20 256
+       C 20 68, 68 20, 256 20 Z"
+    fill="url(#bg)"/>
+  <path
+    d="M 256 23
+       C 442 23, 489 70, 489 256
+       C 489 442, 442 489, 256 489
+       C 70 489, 23 442, 23 256
+       C 23 70, 70 23, 256 23 Z"
+    fill="none"
+    stroke="url(#rim)"
+    stroke-width="6"/>
+
+  <!-- Geometric N link glyph connecting two wireless nodes -->
+  <path
+    d="M 184 358 L 184 176 L 328 336 L 328 154"
+    fill="none"
+    stroke="#1A1617"
+    stroke-width="56"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+  <circle cx="184" cy="358" r="54" fill="#1A1617"/>
+  <circle cx="328" cy="154" r="54" fill="#1A1617"/>
+</svg>
